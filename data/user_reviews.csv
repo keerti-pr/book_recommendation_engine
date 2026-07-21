@@ -1,0 +1,256 @@
+review_id,user_id,book_id,rating,review_text,date_added
+R1001,U970,B001,5,"An absolute masterpiece! Dune completely captivated me from the very first page. Frank Herbert's writing is brilliant, deeply moving, and unforgettable.",2025-03-22
+R1002,U807,B001,5,I could not put this book down! The world-building and character development in Dune are top notch. Highly recommended to everyone who loves Science Fiction!,2025-06-26
+R1003,U902,B001,5,I could not put this book down! The world-building and character development in Dune are top notch. Highly recommended to everyone who loves Science Fiction!,2025-01-16
+R1004,U205,B001,4,"Decent story with solid writing by Frank Herbert. While it had good ideas, it felt somewhat predictable at times.",2025-04-10
+R1005,U364,B001,5,Phenomenal read! The plot twists were astonishing and emotional. Frank Herbert delivers a breathtaking story that stays with you long after reading.,2025-06-12
+R1006,U451,B001,4,"An absolute masterpiece! Dune completely captivated me from the very first page. Frank Herbert's writing is brilliant, deeply moving, and unforgettable.",2025-09-12
+R1007,U178,B001,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-04-27
+R1008,U430,B001,5,"Five stars without question. Dune is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-07-15
+R1009,U915,B001,5,"Five stars without question. Dune is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-20
+R1010,U232,B002,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-15
+R1011,U455,B002,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-06-10
+R1012,U376,B002,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-03-25
+R1013,U708,B002,3,"A solid 3-star book. The world-building in Neuromancer is detailed, but I didn't connect strongly with the main characters.",2025-04-24
+R1014,U339,B002,2,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-09-18
+R1015,U691,B002,3,"Decent story with solid writing by William Gibson. While it had good ideas, it felt somewhat predictable at times.",2025-07-10
+R1016,U630,B002,5,I could not put this book down! The world-building and character development in Neuromancer are top notch. Highly recommended to everyone who loves Science Fiction!,2025-06-28
+R1017,U841,B002,4,Phenomenal read! The plot twists were astonishing and emotional. William Gibson delivers a breathtaking story that stays with you long after reading.,2025-05-15
+R1018,U457,B002,1,Extremely disappointing. Neuromancer failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-08-15
+R1019,U254,B002,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-01-18
+R1020,U691,B002,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-01-11
+R1021,U321,B002,3,"Fairly enjoyable, though not mind-blowing. Good if you like Science Fiction, but don't expect groundbreaking surprises.",2025-06-15
+R1022,U785,B002,3,"A solid 3-star book. The world-building in Neuromancer is detailed, but I didn't connect strongly with the main characters.",2025-06-12
+R1023,U979,B002,1,"Not for me at all. Neuromancer had so much potential, but turned into a frustrating and predictable letdown.",2025-09-17
+R1024,U909,B003,5,"An absolute masterpiece! Project Hail Mary completely captivated me from the very first page. Andy Weir's writing is brilliant, deeply moving, and unforgettable.",2025-01-10
+R1025,U511,B003,5,"An absolute masterpiece! Project Hail Mary completely captivated me from the very first page. Andy Weir's writing is brilliant, deeply moving, and unforgettable.",2025-03-23
+R1026,U946,B003,3,"Fairly enjoyable, though not mind-blowing. Good if you like Science Fiction, but don't expect groundbreaking surprises.",2025-04-28
+R1027,U887,B003,5,I could not put this book down! The world-building and character development in Project Hail Mary are top notch. Highly recommended to everyone who loves Science Fiction!,2025-03-13
+R1028,U562,B003,3,"A solid 3-star book. The world-building in Project Hail Mary is detailed, but I didn't connect strongly with the main characters.",2025-04-23
+R1029,U433,B003,5,"Five stars without question. Project Hail Mary is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-09-20
+R1030,U738,B003,5,Phenomenal read! The plot twists were astonishing and emotional. Andy Weir delivers a breathtaking story that stays with you long after reading.,2025-08-18
+R1031,U288,B003,3,"Fairly enjoyable, though not mind-blowing. Good if you like Science Fiction, but don't expect groundbreaking surprises.",2025-03-11
+R1032,U101,B003,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-18
+R1033,U771,B003,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-09-14
+R1034,U302,B003,3,"Decent story with solid writing by Andy Weir. While it had good ideas, it felt somewhat predictable at times.",2025-01-27
+R1035,U251,B003,4,"Decent story with solid writing by Andy Weir. While it had good ideas, it felt somewhat predictable at times.",2025-07-21
+R1036,U240,B004,3,"Decent story with solid writing by Cixin Liu. While it had good ideas, it felt somewhat predictable at times.",2025-04-13
+R1037,U922,B004,2,Extremely disappointing. The Three-Body Problem failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-05-19
+R1038,U414,B004,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-08-23
+R1039,U706,B004,5,"An absolute masterpiece! The Three-Body Problem completely captivated me from the very first page. Cixin Liu's writing is brilliant, deeply moving, and unforgettable.",2025-08-14
+R1040,U391,B004,4,"A solid 3-star book. The world-building in The Three-Body Problem is detailed, but I didn't connect strongly with the main characters.",2025-03-15
+R1041,U652,B004,3,"An interesting read overall. The Three-Body Problem has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-03-23
+R1042,U432,B004,1,Extremely disappointing. The Three-Body Problem failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-03-25
+R1043,U861,B004,4,Phenomenal read! The plot twists were astonishing and emotional. Cixin Liu delivers a breathtaking story that stays with you long after reading.,2025-08-11
+R1044,U451,B004,5,"An absolute masterpiece! The Three-Body Problem completely captivated me from the very first page. Cixin Liu's writing is brilliant, deeply moving, and unforgettable.",2025-03-18
+R1045,U934,B004,5,"Five stars without question. The Three-Body Problem is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-28
+R1046,U504,B004,3,"Decent story with solid writing by Cixin Liu. While it had good ideas, it felt somewhat predictable at times.",2025-05-19
+R1047,U895,B004,3,"Decent story with solid writing by Cixin Liu. While it had good ideas, it felt somewhat predictable at times.",2025-04-16
+R1048,U124,B004,2,"Not for me at all. The Three-Body Problem had so much potential, but turned into a frustrating and predictable letdown.",2025-03-27
+R1049,U756,B005,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-02-11
+R1050,U948,B005,4,Phenomenal read! The plot twists were astonishing and emotional. Isaac Asimov delivers a breathtaking story that stays with you long after reading.,2025-04-10
+R1051,U711,B005,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-13
+R1052,U608,B005,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-18
+R1053,U504,B005,5,Phenomenal read! The plot twists were astonishing and emotional. Isaac Asimov delivers a breathtaking story that stays with you long after reading.,2025-06-18
+R1054,U832,B005,5,"An absolute masterpiece! Foundation completely captivated me from the very first page. Isaac Asimov's writing is brilliant, deeply moving, and unforgettable.",2025-04-28
+R1055,U531,B005,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-25
+R1056,U877,B005,4,Phenomenal read! The plot twists were astonishing and emotional. Isaac Asimov delivers a breathtaking story that stays with you long after reading.,2025-05-28
+R1057,U519,B005,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-04-27
+R1058,U225,B005,3,"A solid 3-star book. The world-building in Foundation is detailed, but I didn't connect strongly with the main characters.",2025-04-20
+R1059,U790,B005,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-22
+R1060,U427,B006,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-03-28
+R1061,U245,B006,3,"A solid 3-star book. The world-building in The Name of the Wind is detailed, but I didn't connect strongly with the main characters.",2025-01-28
+R1062,U797,B006,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-24
+R1063,U303,B006,5,"Five stars without question. The Name of the Wind is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-02-10
+R1064,U972,B006,5,"An absolute masterpiece! The Name of the Wind completely captivated me from the very first page. Patrick Rothfuss's writing is brilliant, deeply moving, and unforgettable.",2025-09-18
+R1065,U818,B006,5,"Five stars without question. The Name of the Wind is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-03-14
+R1066,U347,B006,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-04-15
+R1067,U642,B006,4,"Fairly enjoyable, though not mind-blowing. Good if you like Fantasy, but don't expect groundbreaking surprises.",2025-09-23
+R1068,U737,B007,5,"Five stars without question. The Way of Kings is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-08-27
+R1069,U891,B007,5,"An absolute masterpiece! The Way of Kings completely captivated me from the very first page. Brandon Sanderson's writing is brilliant, deeply moving, and unforgettable.",2025-07-20
+R1070,U855,B007,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-03-11
+R1071,U704,B007,4,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-05-10
+R1072,U858,B007,4,"An absolute masterpiece! The Way of Kings completely captivated me from the very first page. Brandon Sanderson's writing is brilliant, deeply moving, and unforgettable.",2025-05-15
+R1073,U907,B007,2,Extremely disappointing. The Way of Kings failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-05-10
+R1074,U752,B007,5,"An absolute masterpiece! The Way of Kings completely captivated me from the very first page. Brandon Sanderson's writing is brilliant, deeply moving, and unforgettable.",2025-01-18
+R1075,U160,B007,5,"Five stars without question. The Way of Kings is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-09-24
+R1076,U205,B007,5,Phenomenal read! The plot twists were astonishing and emotional. Brandon Sanderson delivers a breathtaking story that stays with you long after reading.,2025-06-15
+R1077,U545,B007,5,I could not put this book down! The world-building and character development in The Way of Kings are top notch. Highly recommended to everyone who loves Fantasy!,2025-05-27
+R1078,U425,B008,3,"Fairly enjoyable, though not mind-blowing. Good if you like Fantasy, but don't expect groundbreaking surprises.",2025-01-16
+R1079,U330,B008,5,Phenomenal read! The plot twists were astonishing and emotional. Madeline Miller delivers a breathtaking story that stays with you long after reading.,2025-02-12
+R1080,U468,B008,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-02-19
+R1081,U128,B008,4,"Five stars without question. Circe is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-05-15
+R1082,U609,B008,4,Phenomenal read! The plot twists were astonishing and emotional. Madeline Miller delivers a breathtaking story that stays with you long after reading.,2025-07-11
+R1083,U590,B008,2,"Not for me at all. Circe had so much potential, but turned into a frustrating and predictable letdown.",2025-02-24
+R1084,U409,B008,4,Phenomenal read! The plot twists were astonishing and emotional. Madeline Miller delivers a breathtaking story that stays with you long after reading.,2025-09-21
+R1085,U593,B008,5,I could not put this book down! The world-building and character development in Circe are top notch. Highly recommended to everyone who loves Fantasy!,2025-02-12
+R1086,U655,B008,4,Phenomenal read! The plot twists were astonishing and emotional. Madeline Miller delivers a breathtaking story that stays with you long after reading.,2025-07-12
+R1087,U388,B008,4,"An interesting read overall. Circe has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-02-11
+R1088,U726,B008,3,"A solid 3-star book. The world-building in Circe is detailed, but I didn't connect strongly with the main characters.",2025-08-15
+R1089,U114,B008,3,"An interesting read overall. Circe has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-08-16
+R1090,U686,B009,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-06-21
+R1091,U501,B009,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-24
+R1092,U794,B009,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-08-11
+R1093,U138,B009,4,"Decent story with solid writing by J.R.R. Tolkien. While it had good ideas, it felt somewhat predictable at times.",2025-05-28
+R1094,U442,B009,3,"Fairly enjoyable, though not mind-blowing. Good if you like Fantasy, but don't expect groundbreaking surprises.",2025-07-11
+R1095,U915,B009,2,"Boring, repetitive, and poorly paced. I expected much more from a book with such a high rating.",2025-03-28
+R1096,U148,B009,2,Extremely disappointing. The Hobbit failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-06-10
+R1097,U293,B009,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-02-21
+R1098,U289,B009,5,Phenomenal read! The plot twists were astonishing and emotional. J.R.R. Tolkien delivers a breathtaking story that stays with you long after reading.,2025-01-11
+R1099,U658,B009,5,"Five stars without question. The Hobbit is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-04-12
+R1100,U582,B009,5,"Five stars without question. The Hobbit is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-02-19
+R1101,U671,B010,5,"Five stars without question. A Game of Thrones is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-03-21
+R1102,U465,B010,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-03-23
+R1103,U811,B010,4,Phenomenal read! The plot twists were astonishing and emotional. George R.R. Martin delivers a breathtaking story that stays with you long after reading.,2025-02-20
+R1104,U121,B010,3,"Decent story with solid writing by George R.R. Martin. While it had good ideas, it felt somewhat predictable at times.",2025-05-27
+R1105,U116,B010,5,Phenomenal read! The plot twists were astonishing and emotional. George R.R. Martin delivers a breathtaking story that stays with you long after reading.,2025-05-10
+R1106,U289,B010,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-04-28
+R1107,U248,B010,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-02-24
+R1108,U901,B010,5,Phenomenal read! The plot twists were astonishing and emotional. George R.R. Martin delivers a breathtaking story that stays with you long after reading.,2025-09-28
+R1109,U308,B010,4,"An absolute masterpiece! A Game of Thrones completely captivated me from the very first page. George R.R. Martin's writing is brilliant, deeply moving, and unforgettable.",2025-02-25
+R1110,U344,B010,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-03-22
+R1111,U298,B010,5,Phenomenal read! The plot twists were astonishing and emotional. George R.R. Martin delivers a breathtaking story that stays with you long after reading.,2025-07-18
+R1112,U582,B011,2,I struggled to finish this book. The characters were unlikable and Gillian Flynn's style was overly tedious and confusing.,2025-09-17
+R1113,U838,B011,4,"Five stars without question. Gone Girl is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-03-12
+R1114,U281,B011,4,"Five stars without question. Gone Girl is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-06-18
+R1115,U959,B011,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-11
+R1116,U578,B011,4,Phenomenal read! The plot twists were astonishing and emotional. Gillian Flynn delivers a breathtaking story that stays with you long after reading.,2025-07-21
+R1117,U272,B011,5,"Five stars without question. Gone Girl is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-09-26
+R1118,U157,B011,5,I could not put this book down! The world-building and character development in Gone Girl are top notch. Highly recommended to everyone who loves Thriller!,2025-06-16
+R1119,U624,B011,5,"Five stars without question. Gone Girl is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-08-26
+R1120,U167,B011,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-17
+R1121,U501,B011,3,"An interesting read overall. Gone Girl has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-08-14
+R1122,U978,B011,3,"An interesting read overall. Gone Girl has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-03-14
+R1123,U500,B011,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-08-17
+R1124,U586,B012,5,"An absolute masterpiece! The Silent Patient completely captivated me from the very first page. Alex Michaelides's writing is brilliant, deeply moving, and unforgettable.",2025-09-17
+R1125,U785,B012,3,"Fairly enjoyable, though not mind-blowing. Good if you like Thriller, but don't expect groundbreaking surprises.",2025-01-23
+R1126,U398,B012,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-09-24
+R1127,U764,B012,4,"An absolute masterpiece! The Silent Patient completely captivated me from the very first page. Alex Michaelides's writing is brilliant, deeply moving, and unforgettable.",2025-07-15
+R1128,U772,B012,5,I could not put this book down! The world-building and character development in The Silent Patient are top notch. Highly recommended to everyone who loves Thriller!,2025-04-25
+R1129,U248,B012,5,Phenomenal read! The plot twists were astonishing and emotional. Alex Michaelides delivers a breathtaking story that stays with you long after reading.,2025-08-23
+R1130,U831,B012,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-09-20
+R1131,U615,B012,4,I could not put this book down! The world-building and character development in The Silent Patient are top notch. Highly recommended to everyone who loves Thriller!,2025-05-23
+R1132,U379,B012,1,"Not for me at all. The Silent Patient had so much potential, but turned into a frustrating and predictable letdown.",2025-09-16
+R1133,U577,B012,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-18
+R1134,U475,B012,5,Phenomenal read! The plot twists were astonishing and emotional. Alex Michaelides delivers a breathtaking story that stays with you long after reading.,2025-04-22
+R1135,U740,B012,4,Phenomenal read! The plot twists were astonishing and emotional. Alex Michaelides delivers a breathtaking story that stays with you long after reading.,2025-03-17
+R1136,U311,B012,2,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-01-24
+R1137,U438,B012,4,I could not put this book down! The world-building and character development in The Silent Patient are top notch. Highly recommended to everyone who loves Thriller!,2025-07-23
+R1138,U603,B013,4,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-03-27
+R1139,U881,B013,5,I could not put this book down! The world-building and character development in The Da Vinci Code are top notch. Highly recommended to everyone who loves Mystery!,2025-05-26
+R1140,U986,B013,5,I could not put this book down! The world-building and character development in The Da Vinci Code are top notch. Highly recommended to everyone who loves Mystery!,2025-05-16
+R1141,U559,B013,5,"Five stars without question. The Da Vinci Code is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-07-14
+R1142,U420,B013,4,"Five stars without question. The Da Vinci Code is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-02-20
+R1143,U551,B013,4,"Fairly enjoyable, though not mind-blowing. Good if you like Mystery, but don't expect groundbreaking surprises.",2025-02-18
+R1144,U388,B013,4,Phenomenal read! The plot twists were astonishing and emotional. Dan Brown delivers a breathtaking story that stays with you long after reading.,2025-05-17
+R1145,U513,B013,2,"Not for me at all. The Da Vinci Code had so much potential, but turned into a frustrating and predictable letdown.",2025-09-27
+R1146,U391,B013,1,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-08-25
+R1147,U513,B013,5,I could not put this book down! The world-building and character development in The Da Vinci Code are top notch. Highly recommended to everyone who loves Mystery!,2025-01-10
+R1148,U862,B014,5,"Five stars without question. And Then There Were None is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-11
+R1149,U640,B014,5,I could not put this book down! The world-building and character development in And Then There Were None are top notch. Highly recommended to everyone who loves Mystery!,2025-06-26
+R1150,U107,B014,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-07-15
+R1151,U437,B014,5,I could not put this book down! The world-building and character development in And Then There Were None are top notch. Highly recommended to everyone who loves Mystery!,2025-01-25
+R1152,U285,B014,5,"Five stars without question. And Then There Were None is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-06-27
+R1153,U686,B014,4,Phenomenal read! The plot twists were astonishing and emotional. Agatha Christie delivers a breathtaking story that stays with you long after reading.,2025-09-25
+R1154,U259,B014,5,"An absolute masterpiece! And Then There Were None completely captivated me from the very first page. Agatha Christie's writing is brilliant, deeply moving, and unforgettable.",2025-01-27
+R1155,U518,B014,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-28
+R1156,U189,B014,3,"Fairly enjoyable, though not mind-blowing. Good if you like Mystery, but don't expect groundbreaking surprises.",2025-05-21
+R1157,U462,B015,2,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-02-12
+R1158,U455,B015,1,"Not for me at all. 1984 had so much potential, but turned into a frustrating and predictable letdown.",2025-09-25
+R1159,U707,B015,5,I could not put this book down! The world-building and character development in 1984 are top notch. Highly recommended to everyone who loves Classics!,2025-07-23
+R1160,U748,B015,4,"An absolute masterpiece! 1984 completely captivated me from the very first page. George Orwell's writing is brilliant, deeply moving, and unforgettable.",2025-05-25
+R1161,U386,B015,3,"Decent story with solid writing by George Orwell. While it had good ideas, it felt somewhat predictable at times.",2025-03-23
+R1162,U306,B015,2,"Boring, repetitive, and poorly paced. I expected much more from a book with such a high rating.",2025-02-25
+R1163,U413,B015,4,"Five stars without question. 1984 is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-05-21
+R1164,U271,B015,4,"A solid 3-star book. The world-building in 1984 is detailed, but I didn't connect strongly with the main characters.",2025-09-20
+R1165,U527,B015,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-06-12
+R1166,U727,B015,5,"An absolute masterpiece! 1984 completely captivated me from the very first page. George Orwell's writing is brilliant, deeply moving, and unforgettable.",2025-07-22
+R1167,U405,B015,5,"An absolute masterpiece! 1984 completely captivated me from the very first page. George Orwell's writing is brilliant, deeply moving, and unforgettable.",2025-09-13
+R1168,U301,B015,5,"Five stars without question. 1984 is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-09-26
+R1169,U595,B015,5,I could not put this book down! The world-building and character development in 1984 are top notch. Highly recommended to everyone who loves Classics!,2025-07-16
+R1170,U491,B016,5,I could not put this book down! The world-building and character development in To Kill a Mockingbird are top notch. Highly recommended to everyone who loves Classics!,2025-03-27
+R1171,U326,B016,3,"Fairly enjoyable, though not mind-blowing. Good if you like Classics, but don't expect groundbreaking surprises.",2025-02-10
+R1172,U471,B016,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-07-27
+R1173,U612,B016,3,"Fairly enjoyable, though not mind-blowing. Good if you like Classics, but don't expect groundbreaking surprises.",2025-02-19
+R1174,U698,B016,1,Extremely disappointing. To Kill a Mockingbird failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-01-14
+R1175,U875,B016,3,"Fairly enjoyable, though not mind-blowing. Good if you like Classics, but don't expect groundbreaking surprises.",2025-05-16
+R1176,U418,B016,4,I could not put this book down! The world-building and character development in To Kill a Mockingbird are top notch. Highly recommended to everyone who loves Classics!,2025-03-20
+R1177,U620,B016,2,"Not for me at all. To Kill a Mockingbird had so much potential, but turned into a frustrating and predictable letdown.",2025-01-21
+R1178,U264,B016,5,"Five stars without question. To Kill a Mockingbird is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-28
+R1179,U279,B016,5,"An absolute masterpiece! To Kill a Mockingbird completely captivated me from the very first page. Harper Lee's writing is brilliant, deeply moving, and unforgettable.",2025-09-12
+R1180,U569,B016,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-08-18
+R1181,U863,B016,4,"Fairly enjoyable, though not mind-blowing. Good if you like Classics, but don't expect groundbreaking surprises.",2025-07-18
+R1182,U339,B016,4,"A solid 3-star book. The world-building in To Kill a Mockingbird is detailed, but I didn't connect strongly with the main characters.",2025-09-26
+R1183,U509,B017,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-05-11
+R1184,U888,B017,5,I could not put this book down! The world-building and character development in The Great Gatsby are top notch. Highly recommended to everyone who loves Classics!,2025-07-12
+R1185,U625,B017,4,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-08-15
+R1186,U804,B017,4,I could not put this book down! The world-building and character development in The Great Gatsby are top notch. Highly recommended to everyone who loves Classics!,2025-02-25
+R1187,U360,B017,5,"An absolute masterpiece! The Great Gatsby completely captivated me from the very first page. F. Scott Fitzgerald's writing is brilliant, deeply moving, and unforgettable.",2025-05-11
+R1188,U169,B017,4,"Decent story with solid writing by F. Scott Fitzgerald. While it had good ideas, it felt somewhat predictable at times.",2025-03-26
+R1189,U947,B017,5,"Five stars without question. The Great Gatsby is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-18
+R1190,U350,B017,5,"Five stars without question. The Great Gatsby is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-24
+R1191,U445,B017,4,"An absolute masterpiece! The Great Gatsby completely captivated me from the very first page. F. Scott Fitzgerald's writing is brilliant, deeply moving, and unforgettable.",2025-03-18
+R1192,U857,B017,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-01-16
+R1193,U860,B017,5,"An absolute masterpiece! The Great Gatsby completely captivated me from the very first page. F. Scott Fitzgerald's writing is brilliant, deeply moving, and unforgettable.",2025-09-12
+R1194,U668,B017,5,Phenomenal read! The plot twists were astonishing and emotional. F. Scott Fitzgerald delivers a breathtaking story that stays with you long after reading.,2025-08-28
+R1195,U163,B017,2,Extremely disappointing. The Great Gatsby failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-05-10
+R1196,U666,B017,5,I could not put this book down! The world-building and character development in The Great Gatsby are top notch. Highly recommended to everyone who loves Classics!,2025-05-14
+R1197,U322,B018,3,"Decent story with solid writing by Matt Haig. While it had good ideas, it felt somewhat predictable at times.",2025-06-17
+R1198,U116,B018,1,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-09-25
+R1199,U188,B018,5,I could not put this book down! The world-building and character development in The Midnight Library are top notch. Highly recommended to everyone who loves Contemporary!,2025-09-11
+R1200,U106,B018,5,Phenomenal read! The plot twists were astonishing and emotional. Matt Haig delivers a breathtaking story that stays with you long after reading.,2025-07-20
+R1201,U670,B018,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-04-25
+R1202,U669,B018,5,Phenomenal read! The plot twists were astonishing and emotional. Matt Haig delivers a breathtaking story that stays with you long after reading.,2025-05-14
+R1203,U416,B018,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-28
+R1204,U537,B018,2,Extremely disappointing. The Midnight Library failed to live up to the hype. The pacing was painfully slow and the dialogue felt flat.,2025-08-12
+R1205,U914,B018,2,"Not for me at all. The Midnight Library had so much potential, but turned into a frustrating and predictable letdown.",2025-08-13
+R1206,U969,B018,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-02-19
+R1207,U107,B018,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-04-16
+R1208,U225,B018,4,"Fairly enjoyable, though not mind-blowing. Good if you like Contemporary, but don't expect groundbreaking surprises.",2025-01-15
+R1209,U109,B019,4,"An absolute masterpiece! Klara and the Sun completely captivated me from the very first page. Kazuo Ishiguro's writing is brilliant, deeply moving, and unforgettable.",2025-01-28
+R1210,U310,B019,2,"Boring, repetitive, and poorly paced. I expected much more from a book with such a high rating.",2025-02-10
+R1211,U857,B019,5,"Five stars without question. Klara and the Sun is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-06-25
+R1212,U931,B019,5,I could not put this book down! The world-building and character development in Klara and the Sun are top notch. Highly recommended to everyone who loves Literary Fiction!,2025-01-21
+R1213,U573,B019,5,"Five stars without question. Klara and the Sun is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-02-15
+R1214,U921,B019,3,"Fairly enjoyable, though not mind-blowing. Good if you like Literary Fiction, but don't expect groundbreaking surprises.",2025-06-19
+R1215,U673,B019,4,"Fairly enjoyable, though not mind-blowing. Good if you like Literary Fiction, but don't expect groundbreaking surprises.",2025-02-22
+R1216,U563,B019,5,"Five stars without question. Klara and the Sun is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-28
+R1217,U287,B020,4,I could not put this book down! The world-building and character development in Atomic Habits are top notch. Highly recommended to everyone who loves Nonfiction!,2025-07-14
+R1218,U397,B020,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-01-16
+R1219,U159,B020,3,"An interesting read overall. Atomic Habits has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-04-12
+R1220,U783,B020,5,Phenomenal read! The plot twists were astonishing and emotional. James Clear delivers a breathtaking story that stays with you long after reading.,2025-05-23
+R1221,U901,B020,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-06-18
+R1222,U608,B020,5,"An absolute masterpiece! Atomic Habits completely captivated me from the very first page. James Clear's writing is brilliant, deeply moving, and unforgettable.",2025-02-14
+R1223,U656,B020,3,"An interesting read overall. Atomic Habits has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-06-20
+R1224,U133,B020,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-08-19
+R1225,U399,B020,4,"A solid 3-star book. The world-building in Atomic Habits is detailed, but I didn't connect strongly with the main characters.",2025-09-23
+R1226,U606,B020,5,Phenomenal read! The plot twists were astonishing and emotional. James Clear delivers a breathtaking story that stays with you long after reading.,2025-07-14
+R1227,U569,B020,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-02-10
+R1228,U798,B020,4,"Five stars without question. Atomic Habits is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-06-28
+R1229,U325,B020,4,Phenomenal read! The plot twists were astonishing and emotional. James Clear delivers a breathtaking story that stays with you long after reading.,2025-07-10
+R1230,U994,B020,5,I could not put this book down! The world-building and character development in Atomic Habits are top notch. Highly recommended to everyone who loves Nonfiction!,2025-09-14
+R1231,U646,B021,5,"Five stars without question. Sapiens: A Brief History of Humankind is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-08-15
+R1232,U312,B021,5,Phenomenal read! The plot twists were astonishing and emotional. Yuval Noah Harari delivers a breathtaking story that stays with you long after reading.,2025-08-25
+R1233,U706,B021,5,"Five stars without question. Sapiens: A Brief History of Humankind is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-01-28
+R1234,U783,B021,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-04-23
+R1235,U187,B021,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-03-22
+R1236,U773,B021,4,"An absolute masterpiece! Sapiens: A Brief History of Humankind completely captivated me from the very first page. Yuval Noah Harari's writing is brilliant, deeply moving, and unforgettable.",2025-01-20
+R1237,U740,B021,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-03-19
+R1238,U347,B021,3,"A solid 3-star book. The world-building in Sapiens: A Brief History of Humankind is detailed, but I didn't connect strongly with the main characters.",2025-08-18
+R1239,U558,B021,3,"Fairly enjoyable, though not mind-blowing. Good if you like Nonfiction, but don't expect groundbreaking surprises.",2025-09-28
+R1240,U945,B021,4,"Five stars without question. Sapiens: A Brief History of Humankind is rich, atmospheric, and exquisitely crafted. A triumphant work of genius!",2025-07-22
+R1241,U196,B021,3,"A solid 3-star book. The world-building in Sapiens: A Brief History of Humankind is detailed, but I didn't connect strongly with the main characters.",2025-07-22
+R1242,U381,B022,5,Phenomenal read! The plot twists were astonishing and emotional. Daniel Kahneman delivers a breathtaking story that stays with you long after reading.,2025-07-10
+R1243,U285,B022,4,Phenomenal read! The plot twists were astonishing and emotional. Daniel Kahneman delivers a breathtaking story that stays with you long after reading.,2025-05-16
+R1244,U981,B022,3,"An interesting read overall. Thinking, Fast and Slow has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-06-14
+R1245,U527,B022,4,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-05-28
+R1246,U348,B022,1,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-03-13
+R1247,U750,B022,5,"An absolute masterpiece! Thinking, Fast and Slow completely captivated me from the very first page. Daniel Kahneman's writing is brilliant, deeply moving, and unforgettable.",2025-05-15
+R1248,U702,B022,5,"Fascinating concepts, thrilling pace, and incredible depth. Easily one of the best books I have read this year!",2025-06-24
+R1249,U566,B022,3,"Read this for book club. Had some insightful themes and interesting discussions, but average execution.",2025-03-14
+R1250,U309,B022,3,"An interesting read overall. Thinking, Fast and Slow has some great moments, though the pacing slowed down significantly in the middle chapters.",2025-01-16
+R1251,U825,B022,5,"An absolute masterpiece! Thinking, Fast and Slow completely captivated me from the very first page. Daniel Kahneman's writing is brilliant, deeply moving, and unforgettable.",2025-02-15
+R1252,U579,B022,4,"I could not put this book down! The world-building and character development in Thinking, Fast and Slow are top notch. Highly recommended to everyone who loves Nonfiction!",2025-01-27
+R1253,U433,B022,3,"Decent story with solid writing by Daniel Kahneman. While it had good ideas, it felt somewhat predictable at times.",2025-09-14
+R1254,U282,B022,3,"A solid 3-star book. The world-building in Thinking, Fast and Slow is detailed, but I didn't connect strongly with the main characters.",2025-02-21
+R1255,U507,B022,2,"Tiresome read. The plot holes were hard to ignore, and the ending felt rushed and unsatisfying.",2025-09-19

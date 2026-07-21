@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodreads Book Recommender & Sentiment Engine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Top Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-book-bookmark logo-icon"></i>
+                <span class="logo-text">ReadMind <small>Goodreads AI Engine</small></span>
+            </div>
+            <nav class="nav-links">
+                <button class="nav-tab active" data-tab="tab-recommend"><i class="fa-solid fa-wand-magic-sparkles"></i> Recommendations</button>
+                <button class="nav-tab" data-tab="tab-query"><i class="fa-solid fa-sliders"></i> Preference Matcher</button>
+                <button class="nav-tab" data-tab="tab-sentiment"><i class="fa-solid fa-brain"></i> Review Sentiment Analyzer</button>
+                <button class="nav-tab" data-tab="tab-analytics"><i class="fa-solid fa-chart-pie"></i> Dataset Analytics</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-layout">
+
+        <!-- TAB 1: SEED BOOK RECOMMENDATIONS -->
+        <section id="tab-recommend" class="tab-content active">
+            <div class="hero-banner">
+                <h1>Sentiment-Aware Book Recommendations</h1>
+                <p>Combines Goodreads explicit features (genres, author, pages, publication year) with VADER NLP review sentiment intensity to surface your next favorite read.</p>
+            </div>
+
+            <!-- Controls Panel -->
+            <div class="controls-card glass-panel">
+                <div class="control-row">
+                    <!-- Seed Book Selector -->
+                    <div class="control-group flex-2">
+                        <label for="seed-book-select"><i class="fa-solid fa-book"></i> Select Seed Book</label>
+                        <select id="seed-book-select" class="custom-select">
+                            <option value="">Loading Goodreads catalog...</option>
+                        </select>
+                    </div>
+
+                    <!-- Genre Filter -->
+                    <div class="control-group flex-1">
+                        <label for="genre-filter"><i class="fa-solid fa-tags"></i> Genre Filter</label>
+                        <select id="genre-filter" class="custom-select">
+                            <option value="all">All Genres</option>
+                        </select>
+                    </div>
+
+                    <!-- Page Length Bound -->
+                    <div class="control-group flex-1">
+                        <label for="max-pages-input"><i class="fa-solid fa-file-lines"></i> Max Pages</label>
+                        <input type="number" id="max-pages-input" placeholder="e.g. 800" class="custom-input">
+                    </div>
+                </div>
+
+                <div class="control-row secondary-controls">
+                    <!-- Sentiment Weight Slider -->
+                    <div class="control-group flex-2">
+                        <div class="slider-header">
+                            <label><i class="fa-solid fa-heart-pulse"></i> Sentiment vs Feature Weight</label>
+                            <span id="sentiment-weight-val" class="badge-tag">35% Sentiment / 65% Features</span>
+                        </div>
+                        <input type="range" id="sentiment-weight-slider" min="0" max="1" step="0.05" value="0.35" class="custom-slider">
+                    </div>
+
+                    <!-- Action Button -->
+                    <div class="control-group flex-1 btn-align">
+                        <button id="btn-get-recs" class="btn-primary"><i class="fa-solid fa-bolt"></i> Generate Recommendations</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seed Book Overview Card (Dynamic) -->
+            <div id="seed-info-card" class="seed-info-card glass-panel hidden">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Recommendation Results Grid -->
+            <div class="results-header">
+                <h2>Top Recommended Reads</h2>
+                <span id="results-count-badge" class="badge-tag glow">0 Match Results</span>
+            </div>
+
+            <div id="recommendations-grid" class="books-grid">
+                <!-- Recommendations Cards Injected Here -->
+            </div>
+        </section>
+
+
+        <!-- TAB 2: PREFERENCE & MOOD MATCHER -->
+        <section id="tab-query" class="tab-content hidden">
+            <div class="hero-banner">
+                <h1>Custom Preference & Sentiment Matcher</h1>
+                <p>Filter books by keywords, target sentiment vibe (enthusiastic reviews vs critically acclaimed), and explicit genre combinations.</p>
+            </div>
+
+            <div class="controls-card glass-panel">
+                <div class="control-row">
+                    <div class="control-group flex-2">
+                        <label for="query-input"><i class="fa-solid fa-magnifying-glass"></i> Search Keywords or Synopsis Terms</label>
+                        <input type="text" id="query-input" placeholder="e.g. space empire cyberpunk magic dark fantasy" class="custom-input">
+                    </div>
+
+                    <div class="control-group flex-1">
+                        <label for="sentiment-mode-select"><i class="fa-solid fa-face-smile"></i> Review Sentiment Vibe</label>
+                        <select id="sentiment-mode-select" class="custom-select">
+                            <option value="balanced">Balanced (Overall Consensus)</option>
+                            <option value="high_enthusiasm">High Passion & Enthusiasm</option>
+                            <option value="critically_acclaimed">Critically Acclaimed (Highest Weighted Rating)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="control-row">
+                    <div class="control-group flex-1 btn-align">
+                        <button id="btn-query-recs" class="btn-primary"><i class="fa-solid fa-filter"></i> Match Preferences</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="query-results-grid" class="books-grid margin-top-lg">
+                <!-- Query Results -->
+            </div>
+        </section>
+
+
+        <!-- TAB 3: LIVE REVIEW SENTIMENT ANALYZER -->
+        <section id="tab-sentiment" class="tab-content hidden">
+            <div class="hero-banner">
+                <h1>Live Review Sentiment Workbench</h1>
+                <p>Test VADER sentiment analysis on raw reader review texts. Computes compound valence, sentiment distribution, and review impact score.</p>
+            </div>
+
+            <div class="sentiment-workbench glass-panel">
+                <div class="control-group">
+                    <label for="review-textarea"><i class="fa-solid fa-pen-to-square"></i> Paste or Type User Review Text</label>
+                    <textarea id="review-textarea" rows="5" class="custom-textarea" placeholder="e.g. An absolute masterpiece! The world building was brilliant and emotional, though the mid-section was slightly slow..."></textarea>
+                </div>
+
+                <div class="preset-buttons">
+                    <span>Try Sample Reviews:</span>
+                    <button class="btn-chip" data-preset="pos"><i class="fa-solid fa-thumbs-up"></i> Highly Positive</button>
+                    <button class="btn-chip" data-preset="neu"><i class="fa-solid fa-equals"></i> Mixed / Neutral</button>
+                    <button class="btn-chip" data-preset="neg"><i class="fa-solid fa-thumbs-down"></i> Critical / Negative</button>
+                </div>
+
+                <div class="margin-top-md">
+                    <button id="btn-analyze-review" class="btn-primary"><i class="fa-solid fa-microchip"></i> Analyze Review Sentiment</button>
+                </div>
+
+                <!-- Sentiment Output Display -->
+                <div id="sentiment-result-card" class="sentiment-result-card hidden">
+                    <div class="sentiment-badge-row">
+                        <div id="sentiment-label-badge" class="badge-large">POSITIVE</div>
+                        <div class="compound-score-display">
+                            <span>Compound Score:</span>
+                            <strong id="compound-score-val">+0.8500</strong>
+                        </div>
+                    </div>
+
+                    <div class="sentiment-bars-container">
+                        <div class="sentiment-bar-group">
+                            <div class="bar-header"><span>Positivity Ratio</span> <strong id="val-pos">65%</strong></div>
+                            <div class="progress-track"><div id="bar-pos" class="progress-fill pos-fill" style="width: 65%"></div></div>
+                        </div>
+                        <div class="sentiment-bar-group">
+                            <div class="bar-header"><span>Neutrality Ratio</span> <strong id="val-neu">25%</strong></div>
+                            <div class="progress-track"><div id="bar-neu" class="progress-fill neu-fill" style="width: 25%"></div></div>
+                        </div>
+                        <div class="sentiment-bar-group">
+                            <div class="bar-header"><span>Negativity Ratio</span> <strong id="val-neg">10%</strong></div>
+                            <div class="progress-track"><div id="bar-neg" class="progress-fill neg-fill" style="width: 10%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TAB 4: DATASET ANALYTICS -->
+        <section id="tab-analytics" class="tab-content hidden">
+            <div class="hero-banner">
+                <h1>Goodreads Dataset & Sentiment Analytics</h1>
+                <p>Explores catalog statistics, sentiment distributions, and top sentiment-weighted books.</p>
+            </div>
+
+            <div class="analytics-metrics-grid">
+                <div class="metric-card glass-panel">
+                    <i class="fa-solid fa-book-open metric-icon"></i>
+                    <div class="metric-info">
+                        <span class="metric-label">Total Books</span>
+                        <strong id="stat-total-books" class="metric-val">0</strong>
+                    </div>
+                </div>
+
+                <div class="metric-card glass-panel">
+                    <i class="fa-solid fa-comments metric-icon"></i>
+                    <div class="metric-info">
+                        <span class="metric-label">User Reviews Analyzed</span>
+                        <strong id="stat-total-reviews" class="metric-val">0</strong>
+                    </div>
+                </div>
+
+                <div class="metric-card glass-panel">
+                    <i class="fa-solid fa-layer-group metric-icon"></i>
+                    <div class="metric-info">
+                        <span class="metric-label">Explicit Genres Covered</span>
+                        <strong id="stat-total-genres" class="metric-val">0</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="analytics-section margin-top-lg">
+                <h2>Top Sentiment-Weighted Books (Reader Consensus)</h2>
+                <div id="top-sentiment-list" class="glass-panel analytics-list">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Detailed Explanation Modal -->
+    <div id="breakdown-modal" class="modal-overlay hidden">
+        <div class="modal-card glass-panel">
+            <div class="modal-header">
+                <h3 id="modal-book-title">Feature Breakdown</h3>
+                <button id="modal-close" class="btn-icon"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="modal-body" class="modal-body">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
